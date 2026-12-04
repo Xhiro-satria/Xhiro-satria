@@ -48,5 +48,3 @@
 </p>
 
 <br />
-
-*"loro atiku, atiku keloro-loro"*
