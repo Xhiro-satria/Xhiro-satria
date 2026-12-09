@@ -15,14 +15,14 @@
 #### 💻 Web Development
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,python,js,laravel,mysql,prisma" />
+    <img src="https://skillicons.dev/icons?i=php,python,js,laravel,mysql,prisma,express,react" />
   </a>
 </p>
 
 #### 🧪 Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,vscode,postman" />
+    <img src="https://skillicons.dev/icons?i=git,vscode,postman,antigravity" />
   </a>
 </p>
 
